@@ -1,0 +1,7 @@
+# Python caches
+pycache
+
+# Environment files
+.env
+
+
